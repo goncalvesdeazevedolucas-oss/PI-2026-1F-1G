@@ -14,11 +14,11 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  document.addEventListener('click', function (e) {
-    document.querySelectorAll('.dropdown[open]').forEach(function (d) {
-      if (!d.contains(e.target)) d.removeAttribute('open');
-    });
-  });
+
+
+
+
+
 
   document.querySelectorAll('.dot-btn, .vial-btn').forEach(function (btn) {
     btn.addEventListener('click', function (e) {
@@ -124,10 +124,6 @@ document.addEventListener('DOMContentLoaded', function () {
 // Ao clicar: olha o tema atual (data-theme do <html>), inverte (se tá dark vira light, e vice-versa).
 // Aplica esse novo tema no <html>.
 // Salva o novo tema no localStorage, pra lembrar na próxima visita.
-
-// Bloco 3 (linhas 17-21) — sobra do menu antigo
-
-// Fecha um .dropdown[open] se clicar fora dele. Mas esse .dropdown não existe mais no HTML (era do menu suspenso que a gente removeu), então esse trecho tá morto, não faz nada.
 
 // Bloco 4 (linhas 23-31) — abrir a caixinha ao tocar (celular)
 
