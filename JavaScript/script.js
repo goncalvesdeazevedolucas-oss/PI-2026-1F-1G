@@ -1,5 +1,5 @@
 (function () {
-  var saved = localStorage.getItem('sportguard-theme');
+  var saved = localStorage.getItem('sportinfo-theme');
   if (saved) document.documentElement.setAttribute('data-theme', saved);
 })();
 
@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var root = document.documentElement;
       var current = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       root.setAttribute('data-theme', current);
-      localStorage.setItem('sportguard-theme', current);
+      localStorage.setItem('sportinfo-theme', current);
     });
   }
 
@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // Linha 1: (function () { — abre uma função anônima e já vai chamar ela na hora (por causa dos () no final, linha 4). Isso é uma IIFE (função que se autoexecuta). Serve pra rodar esse código imediatamente, sem esperar nada, e sem criar variáveis "soltas" que poderiam bagunçar o resto do script.
 
-// Linha 2: var saved = localStorage.getItem('sportguard-theme'); — localStorage é uma "gaveta" que o navegador guarda por site, e continua salva mesmo se fechar a aba. getItem('sportguard-theme') procura por algo salvo com essa chave. Se já existe (de uma visita anterior), guarda o valor ('light' ou 'dark') na variável saved. Se não existe, saved fica null.
+// Linha 2: var saved = localStorage.getItem('sportinfo-theme'); — localStorage é uma "gaveta" que o navegador guarda por site, e continua salva mesmo se fechar a aba. getItem('sportinfo-theme') procura por algo salvo com essa chave. Se já existe (de uma visita anterior), guarda o valor ('light' ou 'dark') na variável saved. Se não existe, saved fica null.
 
 // Linha 3: if (saved) document.documentElement.setAttribute('data-theme', saved); — document.documentElement é a tag <html>. Se saved tem algum valor (não é null), aplica esse valor no atributo data-theme do <html>. É esse atributo que o CSS usa (html[data-theme="dark"]{...}) pra saber se pinta tudo no modo claro ou escuro.
 
@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // Linha 12: root.setAttribute('data-theme', current); — aplica esse novo valor no <html>, o que faz o CSS mudar todas as cores na hora.
 
-// Linha 13: localStorage.setItem('sportguard-theme', current); — salva esse novo tema na gaveta do navegador, com a mesma chave 'sportguard-theme' que a linha 2 lê. É isso que faz o tema "lembrar" na próxima visita.
+// Linha 13: localStorage.setItem('sportinfo-theme', current); — salva esse novo tema na gaveta do navegador, com a mesma chave 'sportinfo-theme' que a linha 2 lê. É isso que faz o tema "lembrar" na próxima visita.
 
 // Linha 14: }); — fecha a função de clique (linha 9).
 
@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // Bloco 1 (linhas 1-4) — carrega o tema salvo
 
-// localStorage.getItem('sportguard-theme') → busca na "gaveta" do navegador se já tem um tema salvo de visita anterior.
+// localStorage.getItem('sportinfo-theme') → busca na "gaveta" do navegador se já tem um tema salvo de visita anterior.
 // Se tiver, aplica esse tema no <html> (data-theme) na hora, antes da página aparecer, pra não dar aquele flash de tela clara e depois escurecer.
 
 // Bloco 2 (linhas 7-15) — o botão de trocar tema
