@@ -37,6 +37,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+//Explicacão que pedi pro Claude 
 
 // Linha 1: (function () { — abre uma função anônima e já vai chamar ela na hora (por causa dos () no final, linha 4). Isso é uma IIFE (função que se autoexecuta). Serve pra rodar esse código imediatamente, sem esperar nada, e sem criar variáveis "soltas" que poderiam bagunçar o resto do script.
 
