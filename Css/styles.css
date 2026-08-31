@@ -45,48 +45,24 @@ a{color:inherit;}
 ul{list-style:none;}
 
 /* ---------- HERO ---------- */
+.fundo_incio{
+  background-color: #3d0705;
+}
 .hero{
   position:relative;
-  background:
-    radial-gradient(ellipse at 85% 10%, rgba(230,59,46,.25), transparent 55%),
-    linear-gradient(135deg,var(--hero-start),var(--hero-end));
+  background-image{
+    width: 100%;
+    height: 100%;
+  }
   color:#f5ece2;
   padding:110px 6vw 80px;
   overflow:hidden;
-}
-.hero.hero-home{padding-bottom:100px;}
-.hero::before{
-  content:"";
-  position:absolute;
-  right:0; top:0;
-  width:100%; height:100%;
-  background:repeating-linear-gradient(115deg, rgba(230,59,46,.18) 0 2px, transparent 2px 26px);
-  clip-path:polygon(100% 0, 100% 100%, 0 0);
-  pointer-events:none;
 }
 .hero-fade{
   height:70px;
   background:linear-gradient(to bottom, var(--hero-end), transparent);
   pointer-events:none;
 }
-.no-symbol{
-  position:absolute;
-  right:6vw; top:40%;
-  width:90px; height:90px;
-  border-radius:50%;
-  border:7px solid rgba(230,59,46,.55);
-  opacity:.8;
-}
-.hero-home .no-symbol{width:110px; height:110px; border-width:8px; top:38%;}
-.no-symbol::after{
-  content:"";
-  position:absolute;
-  left:50%; top:50%;
-  width:120px; height:7px;
-  background:rgba(230,59,46,.55);
-  transform:translate(-50%,-50%) rotate(45deg);
-}
-.hero-home .no-symbol::after{width:150px; height:8px;}
 .logo{
   font-family:var(--font-display);
   font-size:1.05rem;
@@ -119,7 +95,8 @@ ul{list-style:none;}
   font-size:clamp(2.2rem,6vw,3.4rem);
   line-height:1.06; text-transform:uppercase;
 }
-.hero-home h1{font-size:clamp(2.3rem,6vw,4rem); max-width:600px;}
+.hero-home h1{font-size:clamp(2.3rem,6vw,4rem); max-width:600px;
+}
 .hero h1 span{color:var(--accent);}
 .hero p.sub{
   position:relative; z-index:2;
@@ -276,6 +253,13 @@ main{max-width:960px; margin:0 auto 70px; padding:0 6vw; display:flex; flex-dire
   aspect-ratio:3/4; background:var(--inner-bg); color:var(--inner-text);
   display:flex; align-items:center; justify-content:center; text-align:center;
   border-radius:16px; font-weight:600; font-size:.85rem; padding:14px;
+  background-image: url(../Imagens/Lucas.jpeg); background-position: center; background-size: 600px 500px;
+}
+.member-photo2{
+  aspect-ratio:3/4; background:var(--inner-bg); color:var(--inner-text);
+  display:flex; align-items:center; justify-content:center; text-align:center;
+  border-radius:16px; font-weight:600; font-size:.85rem; padding:14px;
+  background-image: url(../Imagens/rian.jpeg); background-position: center; background-size: 600px 500px;
 }
 .member h3{font-size:.95rem; font-weight:700;}
 .member p{font-size:.82rem; color:var(--outer-muted); line-height:1.5;}
